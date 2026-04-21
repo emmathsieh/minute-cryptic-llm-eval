@@ -1,0 +1,510 @@
+Clue,Definition,Answer,Def_Ans_Cos_Sim,Is_Synonym_or_Sub
+Love initially absent from prom dance (7),Love,ROMANCE,0.045573612711752684,0
+Dropped Jacksonville's latest quarterback after non-pass? (4),Dropped,FELL,0.0,1
+"Broadcaster’s question: “Is Jamie Oliver completely naked?” (2, 1, 4)",Broadcaster's question,AM I LIVE,0.0,0
+He's into splattering paint - quite the scene-maker! (8),quite the scene-maker,THESPIAN,0.10429992438135707,0
+Package returned in Wednesday’s post (4),post,SEND,0.0,0
+No more texting inside by primary classmates… & teachers (7),No more,EXTINCT,0.0,1
+"Rich, 6'6"", with dreamy face (5)",Rich,VIVID,0.0,1
+"Beau, Victor, Rocky, Neil, Nate (9)",Beau,VALENTINE,0.0,1
+Support astrophysicist after being stripped of award and key qualifications (6),Support,ASSIST,0.03758537834999069,1
+"""Never coming back!"" Dining experience ends with cold dish? (7)",cold dish?,REVENGE,0.0,0
+Repeat this passage: “Ruthless truth boothed by uncouth sleuth” (7),Repeat this passage,SHUTTLE,0.021998790242674163,0
+"For example, an elephant over 50 reproduced three times (10)",reproduced three times,QUADRUPLED,0.050951883297572415,1
+How illusionist disguises a dead giveaway? (4),a dead giveaway?,WILL,0.0,0
+Break free from hunter's latest bird trap (4),bird trap,BEAK,0.04148532126934762,0
+"Anagram indicator? Yes - here, every single word is! (10)","here, every single word is!",DICTIONARY,0.04789307655642859,1
+Pit players or co-captain against six highest-rated centres? (9),Pit players,ORCHESTRA,0.0,0
+"Car somersaults during distance event, defying belief (7)","event, defying belief",MIRACLE,0.0,1
+"Behind schedule, chasing trains, I went express internationally? (9)",xpress internationally?,TRANSLATE,0.03479336154557669,1
+Ground uneven! Pesky mole! (3),mole,SPY,0.0,0
+Satisfactory sausage misses first and second medals for delicacy (7),delicacy,FINESSE,0.0,1
+"Opening two letters from clown, touchingly sad? (4)",sad,DOWN,0.0,0
+"Plain, unsalted barnacle (4)",Plain,BARE,0.0,0
+"Fig 'n' ram! (5, 7)",Fig 'n' ram!,MIXED FARMING,0.04152149675688368,0
+Right Hook! Left Jab! Counter! Counter! (3),Counter,BAR,0.05210953557046618,1
+Doctor transplants heart with heart of one! (5),one,DONOR,0.06123094334544521,0
+"Wolf pack roved with uncertainty, initially turning back (6)",Wolf,DEVOUR,0.0,0
+"Son, I'm cut! Chopped a digit off, maybe? (8)","a digit off, maybe?",MISCOUNT,0.04276110949405713,0
+Eva and Ruth - runners up to Miss World (5),World,EARTH,0.0,0
+Primate couples with priority in boarding Noah's boat? (6),Primate,BONOBO,0.0,0
+_ < 20? (10),_,UNDERSCORE,0.0,1
+"Add a dash of honey, cut one pea, then spread liberally (9)",Add a dash,HYPHENATE,0.0,0
+Box for dead pet of Schrödinger contains almost half-skeleton (6),Box for dead,CASKET,0.0,1
+Torpedo! Boat wreckage swallowed by rough sea around midnight (8),Torpedo,SABOTAGE,0.0,0
+Lie (v.) to twist; to conceal (4),to conceal,VEIL,0.03930104697682116,0
+"Surrounded by frantic maids shouting ""TEA!"" (6)",Surrounded by,AMIDST,0.0,0
+Defending human rights leads to actions showing heart & grit (5),grit,GNASH,0.05355095314996731,0
+Display by exotic bird has swallows beginning to notice (8),Display,BRANDISH,0.10485400535675758,0
+"Last lecture of course to teach overworked pupils? (3, 6)",overworked pupils?,EYE STRAIN,0.0,1
+Original Big Bad Wolf is foremost huffing and puffing creature (8),puffing creature,BLOWFISH,0.021526472077705073,0
+Mark really lost everything after end of relationship (4),Mark,PREY,0.0,1
+"7-Eleven uniform among ugliest uniforms (5, 4)",7-Eleven,MINUS FOUR,0.0,1
+Oceanographer's 9 to 5 is noble? (5),is noble?,ARGON,0.0,0
+"Original dry rot scraped from Victorian-styled drawer from centuries ago? (2, 5)",drawer from centuries ago?,DA VINCI,0.0182715995349951,0
+Alert ears flipped directions (4),Alert,WARN,0.0,1
+Get out! Shakespeare to banish Romeo and bring in Charlie? (6),Get out,ESCAPE,0.0,1
+"i’m eyePAtched! (5, 5)",i’m eyePAtched!,GIANT PANDA,0.01922256238899298,0
+Ghostbusting duo to start uncontrollably blasting weapon (7),blasting weapon,SHOTGUN,0.024469517744177334,0
+String from viola you tuned for composition (6),composition,LAYOUT,0.0,0
+It's not just bad acting that he's into (8),It's not just,CHEATING,0.0,0
+Way? No way! Way. Way? (3),Way?,AYE,0.06804963087832473,1
+"Mister Potato Head, during formative years, close to toddler (7)",Mister,SPRAYER,0.12170566815950139,0
+Chicken crosses avenue to get to the other side? (6),the other side?,HEAVEN,0.04982016437992591,1
+"Hunted lost bear, sleep-deprived grizzly with an appetite (8)",with an appetite,HUNGRILY,0.0,1
+"Spell POTS, SUN, OLD & CAR wrong? (9)",Spell POTS,CAULDRONS,0.02664488780221468,0
+Married life turns cold after we first kiss (7),Married life,WEDLOCK,0.027415158115937675,0
+"Tinder mismatch after swiping right… Abort! (3, 2)",Abort,END IT,0.04604360647426782,1
+Pole Dancer lives at manor - that's secret! (5),Pole Dancer lives at,NORTH,0.0,0
+Places to read two signs overlapping (9),Places to read,LIBRARIES,0.07182906942586206,1
+"Christmas now? (7, 3)",Christmas | now,PRESENT DAY,0.0,0
+"Prancer prances, adorning exterior of tree for Jesus, perhaps (9)","Jesus, perhaps",CARPENTER,0.04590084857396015,0
+"Agitate, unload, dry! (2, 7)","Agitate, unload, dry! (2, 7)",DO LAUNDRY,0.08040436403035117,0
+Leads from our karaoke club amps interfere with Bose volume setting? (8),volume setting?,BOOKCASE,0.04697512719147989,0
+"""Too many!"" you said, leaving a throuple arrangement (8)",Too many,PLETHORA,0.0,0
+Gen Z 🔥 morphs into 🥶 (8),🥶,FREEZING,0.0,1
+Completely and utterly sacred? (6),Completely,WHOLLY,0.10128683096192011,1
+Out-of-control car leads to something horrible!?,Out-of-control car leads to something horrible!?,CRASH,0.01615160988542229,0
+Drops in between Tue-Thu on the way back? (3),Drops,DEW,0.06123094334544521,1
+"Kangaroo chewed oak leaves, eucalyptus bark & fruit (7)",fruit,ORANGES,0.0,0
+"Honey bear fails at beekeeping and misses start to hiving seasons altogether? (3, 4)",seasons altogether?,ONE YEAR,0.042952592697600094,0
+Sweetheart leaving honey all over appendage? Sounds nice! (7),Sounds nice,HARMONY,0.0,0
+"Time's up, drunk driver (7)",driver,IMPETUS,0.0,0
+"Cut up fudge? Yes, I could... can you? (6)",Cut up,SLICED,0.0,0
+"Awkward silence after beloved ultimately says ""I do... not"" (8)","says ""I do... not""",DECLINES,0.04276110949405713,0
+Canine denied stick? (4),stick,CANE,0.0,0
+Maybe professional sweaters unravel the least? (8),Maybe professional sweaters,ATHLETES,0.07313437576632262,0
+"Went inside, texting ""thanks xx"" (6)",xx,TWENTY,0.0,1
+"Tease astrologer, half curiously (5)",Tease,ROAST,0.048185057524899266,0
+"Witch, removing cauldron lid, gets toad's tail and uncooked chicken out (8)",chicken out,WITHDRAW,0.0,1
+"Clients cast non-speaking character in scene? (6, 1)",non-speaking character in scene?,SILENT C,0.0504094193284964,0
+"""Baa, Baa, Black Sheep"" karaoke practice progressing bit-by-bit (5)",Baa,BLEAT,0.06123094334544521,0
+False image in which water finally appears!? (6),False image in which water finally appears!?,MIRAGE,0.09809162158909596,0
+"Sitting in class, I'm pleading for a piece of cake (6)",a piece of cake,SIMPLE,0.05408212989875916,0
+Neo-liberal produces writing with a lot of feeling? (7),writing with a lot of feeling?,BRAILLE,0.0,0
+Sensitive hobbits in film trilogy originally pushed for characters to be taller (5),pushed for characters to be taller,SHIFT,0.018733728088317372,0
+"Doctor Strange fled, concealing identity (6)",Doctor,FIDDLE,0.0,1
+Log location if returning by sub (9),Log location,FIREPLACE,0.0,1
+"Praise for animating Kate Winslet in ""Flushed Away"" (5, 4)",Praise,SWEET TALK,0.0,0
+Run-down backpacker loses backpack (5),Run-down,RECAP,0.038442532713501655,0
+"""Ludicrous!"" I interjected. ""Ludicrous, ludicrous!"" (10)",Ludicrous,RIDICULOUS,0.2528254093477904,0
+"Unlocking kindness, insight and humility, starts with reflection!? (5)","Unlocking kindness, insight and humility, starts with reflection!?",HAIKU,0.013129504028701394,0
+“Out-of-control carousel catapults you” declared fortune tellers (7),fortune tellers,ORACLES,0.07734781234369072,0
+Exclusive school's tall characters expelled by petite principal (5),Exclusive,SCOOP,0.0,0
+Small diamond rings upset love... you've done it now! (6),you've done it now!,SOLVED,0.0233746236914447,1
+"Ancestors of polar, grizzly, panda and teddy counted out loud (9)",Ancestors,FOREBEARS,0.11894148306076503,1
+Splatter half-baked waffles (8),waffles,PRATTLES,0.1875781102289606,0
+Shape of _ountain (4),Shape,FORM,0.0,0
+"Girl swapped clothes with boyfriend for a lark, perhaps? (4)","a lark, perhaps",BIRD,0.0,0
+Former partner ate mostly quinoa for special date (7),special date,EQUINOX,0.0,1
+"Warm fluid, cold air (7)",Warm,CORDIAL,0.0,0
+"One is, in every way, a pig (5)",a pig,SWINE,0.0,1
+Horseshoe slipped in awkward canter for horseman? (7),horseman?,CENTAUR,0.0,1
+Rouse ancestors holding one of these? (6),Rouse ancestors holding one of these?,SEANCE,0.17431887109472388,0
+See outspoken farmers pouring heart out. They live off the land? (9),They live off the land?,SEAFARERS,0.0,1
+Black sheep beginning to moo if it's confused (6),Black sheep,MISFIT,0.0,0
+NOO! SNOW AT 180º? Time to get drenched (7),Time to get drenched,MONSOON,0.0,0
+"Shivers after hour spent devouring ""50 Shades of Grey"" (7)",Shades of Grey,SILVERS,0.05303240066198661,1
+Water-deprived pharaoh dies after mixing up directions to Eden (8),Eden,PARADISE,0.0,1
+Location housing administration's leader!? (6),Location housing administration's leader!?,PALACE,0.0,1
+Tap spade over ground (9),Tap,EAVESDROP,0.046135533763374155,0
+Root canal ache really starts with decay (6),Root,CARROT,0.2300957578583872,1
+Slim odds of solving that (6),Slim,SLIGHT,0.3052062174731,0
+Swarming bumble bees escape stubborn beast (4),stubborn beast,MULE,0.0,0
+"Seductive, romantic guy dumped after ‘mid’ sex (6)",Seductive,EROTIC,0.03327647181829747,1
+"Stalked in bed, werewolf returned after we drifted off? (6)",Stalked in bed,FLOWER,0.0,0
+Summer read “D” from “A-Z”? (5),Summer,ADDER,0.14504048225875943,0
+Egad! I am on duty guarding treasure! (7),treasure,DIAMOND,0.0,0
+"Retiring police diver oddly wanting to refrain from farming (1, 1, 1, 1, 1)",refrain from farming,E I E I O,0.0,0
+Early alien race with many legs (5),race with many legs,RELAY,0.05407634994878565,0
+"Expect seat diagonal to 5B, say (7)",Expect,FORESEE,0.0,1
+"Room for kids, yes? Run back to grab second-grader (7)",Room for kids,NURSERY,0.0,0
+"Curtains need to be restitched after this is detached (3, 3)",Curtains,THE END,0.0,0
+"wAnTed!? (2, 5)",wAnTed!?,AT LARGE,0.0,0
+Private investigator losing 50 from roulette spin (9),spin,PIROUETTE,0.04034890975258778,1
+So... Paul's loosely related to his wife? (7),related to his wife?,SPOUSAL,0.0,0
+"Uproar from little brother texting you ""LOL"" (8)",Uproar,BROUHAHA,0.033276471818297466,1
+Tender letters shared by pub maid and boyfriend? (3),Tender,BID,0.0,0
+Close messy garden shed outside (4),Close,DEAR,0.0,0
+Seizes £1million (8),Seizes,IMPOUNDS,0.03523483848739341,1
+"“Heads, Shoulders, Knees & Toes” wraps up one little performance (4)",little performance,SKIT,0.02834256549121909,1
+"Volatile element or source of vitamin C? (5, 4)",source of vitamin C?,LEMON TREE,0.03816772230154733,0
+Townswomen wanting directions turned up for debate (4),up for debate,MOOT,0.0,1
+Crew from vet centre follows possum without hesitation (5),Crew,POSSE,0.0,1
+Antique rocking chair in empty attic (7),Antique,ARCHAIC,0.034898349366861266,0
+"Brunette’s first two AirPods Pro lost in hair, possibly? (6)","in hair, possibly?",BRAIDS,0.02436955342354579,0
+"Critic rewound stream featuring female, sheepishly? (8)",Critic,REVIEWER,0.0,1
+"Me? Doing bad, kind of blue (6)",kind of blue,INDIGO,0.09646515029994408,1
+Spain's and France's and Italy's earliest hairy humanoid (4),hairy humanoid,YETI,0.0,1
+Tailor billed 500 less for offensive suit? (5),offensive suit?,LIBEL,0.0,1
+Rejected dwarf Bashful left plushy toy unfinished (5),Rejected dwarf,PLUTO,0.0,1
+"Right, Left! Marches keeping time for strikers? (7)",strikers?,MATCHES,0.0,1
+Leaves Inca ruins in Western Hemisphere (7),Leaves,SPINACH,0.0,0
+Sham hearing: litigate partner for a buck (6),Sham,PSEUDO,0.0,1
+20/20 vision eye patch (3),20/20,ONE,0.0,0
+"Blue feathers discarded? (4, 2, 3, 5)",Blue | feathers discarded?,DOWN IN THE DUMPS,0.09198004847453589,0
+Little bit of whisky? Not at two in the morning! (4),Little bit,ATOM,0.0,1
+Slender shiny sharpened steel strikers!? (6),Slender shiny sharpened steel strikers!?,SWORDS,0.0728034210165547,0
+Ballpark teams’ tie-breaker (8),Ballpark,ESTIMATE,0.0,0
+Dressing naked pair for clip (5),Dressing,AIOLI,0.0,0
+"PR pro .rD? (4, 6)",PR pro,SPIN DOCTOR,0.02609042123539067,0
+"Undercover reporter changed surname to protect privacy, initially? (8)",Undercover reporter,SUPERMAN,0.05664114417689861,0
+12 - 55 + n = 9 - 12 (5),9 - 12,TWEEN,0.0,1
+Announced you are divorcing mature spouse (4),spouse,MATE,0.04908259294847067,0
+Campers on alert... bears close to home (8),close to home,PERSONAL,0.0,0
+US coin forsaken by New York stockholder? (3),stockholder? ,PEN,0.0,1
+Religious space cosmonaut struggling with lack of oxygen (7),Religious space,SANCTUM,0.024469517744177334,1
+"David selflessly took off armour, pulled back slingshot, eviscerated giant (4)",giant,VAST,0.05355095314996731,0
+Buzzer-beater was thrown with second on stopwatch (4),Buzzer-beater,SWAT,0.03251029775449261,0
+Every prime cut from homebred cattle? (4),cattle,HERD,0.0,0
+Listen out for Mum (6),Mum,SILENT,0.0,0
+Tingers tolded!? (4),Tingers tolded!?,FIST,0.0,0
+Raise centre of net in badminton? (7),Raise,MENTION,0.0,0
+100% leather lingerie's always turning heads (3),1,ALL,0.0,0
+Blackbeard rumoured to have submerged body part in canal? (7),body part in canal?,EARDRUM,0.022306426837697485,0
+Blank white squares in a box? The first of tricky problems (7),Blank white squares in a box,TISSUES,0.05699752852140604,1
+Playing piano after American season of pipe organs? (9),of pipe organs?,FALLOPIAN,0.04354637499995117,1
+Liking when head of state becomes centrist? (5),Liking,TASTE,0.0,0
+Pig's so crazy for dirt (6),dirt,GOSSIP,0.0,0
+"False start, exiting Boston roundabout (3, 2)",False,NOT SO,0.0,0
+"Small salad of lime and, say, cheese (5)","say, cheese",SMILE,0.06980396906720633,1
+"Fifty-one trillion litres, to be precise (7)",precise,LITERAL,0.0,1
+Midday exhibit oddly cancelled? (6),Midday,TWELVE,0.0,1
+Injured by a third party (8),party,BIRTHDAY,0.07996306790897924,0
+Anonymous tip: awesome puzzle book finally sent around to stores (5),stores,KEEPS,0.04416443453527434,0
+Features of iPad amazed early Apple consumer (4),early Apple consumer,ADAM,0.0279721189839776,0
+Green vines tangled around outcropping (7),Green,ENVIOUS,0.041007060023442815,0
+Clothes for queen's guard ditching uniform in spin-cycle? (4),Clothes for queen,DRAG,0.0,1
+"Cat's head, fish's tail, pig's torso and mare blended!? (7)","Cat's head, fish's tail, pig's torso and mare blended!?",CHIMERA,0.011817521304714801,0
+Mischievous & slightly delighted (3),Mischievous,SLY,0.0,0
+Golf lesson's beginning in month six for Tiger Woods? (6),Tiger Woods?,JUNGLE,0.0,1
+No stamp? Problematic for him! (7),No stamp? Problematic for him!,POSTMAN,0.055436189574118354,0
+Forger's initial on map - it shows treasure spot! Buried gold is fake... (4),fake,FAUX,0.20199309249791833,1
+Got a freshly-made Caesar wrap? (4),Caesar wrap?,TOGA,0.0,0
+Gripping strip scene from Marvel crossover (6),Gripping strip,VELCRO,0.0,0
+Page-turning diary captures male peak of civilisation? (7),peak of civilisation?,PYRAMID,0.020884370422363973,1
+Final exam from a tertiary student with careless typos (7),Final exam,AUTOPSY,0.0,0
+"HARdLY ReMaRKABlE!? (3, 1, 3, 4)",HARdLY ReMaRKABlE!?,NOT A BIG DEAL,0.0,0
+Two couples start to fight? Oh you are noisy! (4),Two couples,FOUR,0.037429037728181624,0
+Temperamental electric air conditioning unit starts malfunctioning under 90 degrees (5),under 90 degrees,ACUTE,0.0,0
+"Niece's starting to be captivated by looping race: lots of Hot Wheels? (6, 3)",Hot Wheels?,STOLEN CAR,0.0,0
+Dry showerhead? Ring plumber fruitlessly (5),Dry,SOBER,0.0,1
+Supply at party is unusually billed? (8),is unusually billed?,PLATYPUS,0.04000024699429192,0
+"Was it comforting to snuggle friends, perhaps? (6)","friends, perhaps",SITCOM,0.0,0
+Even Tom Cruise chases female attention (5),attention,FOCUS,0.0,1
+House cat got fixed by vet centre (7),House,COTTAGE,0.041007060023442815,0
+Gravity department's brief introduction to Hawking (5),Gravity,DEPTH,0.0,0
+Server's mistake leads to food arriving unusually late today (5),Server's mistake,FAULT,0.0,0
+Dave stupidly accepted $0.01 for $0.02? (6),$0.02?,ADVICE,0.0,1
+Song at night club leaves Lucy transfixed by mirrorball? (7),Song at night,LULLABY,0.0,1
+Hate a self-absorbed flirt (5),flirt,TEASE,0.0,0
+"The one devastated volunteer to miss ""One Direction"" (4, 4)",The one,TRUE LOVE,0.16434455676804188,1
+"Abor_ fr__nd_hip!? (3, 4)",Abor_ fr__nd_hip!?,CUT TIES,0.0,0
+Deadly agent playing phone tag (8),Deadly agent,PATHOGEN,0.08124208065886737,0
+"""Goodbye!"" you blurted out, after ladies undressed (5)",Goodbye,ADIEU,0.0,0
+Lead actor finally gets past misaligned teeth (6),Lead,TETHER,0.0,0
+"Top Easter egg of dozen, I think (6)",Top,ZENITH,0.0,0
+"Architect plastered pole's spot? (3, 6)",pole's spot?,THE ARCTIC,0.0,0
+Humans maybe evolved armpits to conserve energy (8),Humans maybe,PRIMATES,0.07824011668808817,1
+Bully swung walking stick during fourth quarter of ballgame (6),Bully,MENACE,0.0,1
+Please... shaken not stirred (6),not stirred,ASLEEP,0.0,0
+"Business disinfected casino to conceal triple murder, perhaps? (3)","murder, perhaps",SIN,0.0,0
+"Pair fouled by ref for enlarging balls (3, 4)",for enlarging balls,AIR PUMP,0.021277616694551114,1
+Think back about origin of Greek horse made of wood sometimes (6),horse made of wood sometimes,KNIGHT,0.0,0
+"Flat, crustless half-size loaf (4)",loaf,LAZE,0.05951439576030657,0
+Nineties freestyle icon known for his energetic MC work? (8),icon known for his energetic MC work?,EINSTEIN,0.03749535224131259,0
+"Get hanky out, choking on words of appreciation (5, 3)",words of appreciation,THANK YOU,0.0,0
+Edison half screwed a lightbulb? (4),lightbulb?,IDEA,0.0,0
+Drinker’s release from prison initiated after back massage (4),Drinker’s release,BURP,0.0,1
+Cold guys heartlessly shun quirky women (7),Cold guys,SNOWMEN,0.0,0
+Bound escapee heard admitting crime essentially (4),Bound,SKIP,0.0,0
+Today’s Wordle partly brought about yawning (6),yawning,DROWSY,0.0,0
+I love doing gymnastics with this extremely springy bunch? (7),springy bunch?,VIOLETS,0.0,0
+Idol tied back ponytail (5),Idol,DEITY,0.0,0
+Goats go off behind baker's trailer for crumbs! (4),crumbs!,RATS,0.0,0
+Kart redesigned to limit carbon footprint (5),footprint,TRACK,0.0,1
+Secretly ditch essay for game with mates? (5),game with mates?,CHESS,0.02827754830752,0
+Christmas song becoming useful for revolving music player? (8),revolving music player?,CAROUSEL,0.01867778023928828,1
+Admit spending time with really odd seaman (7),seaman,ADMIRAL,0.0,1
+Solitary Dancing Queen fan (8),Queen fan,ROYALIST,0.0,0
+"I, for one, say, ""kind of figures!"" (5, 8)","I, for one, say | kind of figures",ROMAN NUMERALS,0.011926221438679458,0
+Beings regularly kept behind Area 51!? (6),Beings regularly kept behind Area 51!?,ALIENS,0.032062815914382085,1
+No coming back after shipwreck? That sucks (6),That sucks,SIPHON,0.03241228053429371,0
+Murder ingredient found in microwave? (4),Murder ingredient,CROW,0.0,0
+Underwater craft acoustically monitored dock (8),dock,SUBTRACT,0.0,1
+Fishnets that could assist fishing vessel's process by seconds (7),Fishnets,HOSIERY,0.0,0
+Engineer rang unknown number when blowing a fuse (5),when blowing a fuse,ANGRY,0.05407634994878565,1
+Play leapfrog across street drains - a fitting game? (6),a fitting game,TETRIS,0.0,0
+Untidy storage sheds or entryways (5),entryways,GATES,0.03630588109329662,0
+"Somewhat ridiculous? On the contrary, it's clear (5)",clear,LUCID,0.0,0
+One goes into debt flying private jet? (5),private jet?,BIDET,0.03221398876475122,0
+Paddleboat's left side or its terminus!? (4),Paddleboat's left side or its terminus!?,PORT,0.06250606793317909,0
+Celebration of big anniversary since humble beginnings (4),Celebration,BASH,0.0,0
+"One wiped out from parenting, struggling with child (8)",with child,PREGNANT,0.0,1
+A Spanish greeting returning a Hawaiian one! (5),a Hawaiian one,ALOHA,0.09744555325097996,1
+"Dove gulped, accidentally eating scorpion's tail (7)",Dove,PLUNGED,0.0,0
+Doll dropped by weekend nursery intruder? (4),nursery intruder?,WEED,0.0,1
+A bit of marijuana use alleviates sickness (6),sickness,NAUSEA,0.0,0
+"Extremely feeble, suffering shiver!? (8)","Extremely feeble, suffering shiver!?",FEVERISH,0.1897498857925409,0
+Perhaps Sydney Sweeney finally follows script now and then (4),Perhaps Sydney,CITY,0.03309598420555933,0
+Face-masked men cough no more! (6),no more,ENOUGH,0.038951942447923486,0
+Old timer in uniform infiltrates island resort (7),Old timer,SUNDIAL,0.0,1
+"Console backing up characters' progress in Sims, Doom, BioShock, Civilisation, Halo 2, Minecraft (6)",Console,SOOTHE,0.0780397286654183,0
+Straight talking any boring fibber (6),Straight,LINEAR,0.0,1
+"Inaccurate claim about America in ""Hamilton"", say (7)","""Hamilton"", say",MUSICAL,0.0,1
+Sumo unceremoniously boxes lightweight? (5),lightweight?,OUNCE,0.0,0
+Lead guitarist fills all but the first bass section? (5),bass section,GILLS,0.03221398876475122,0
+I can do cracks about myself!? (8),I can do cracks about myself!?,COMEDIAN,0.0884200278364779,1
+Active couples starting mountain biking lessons (6),Active,MOBILE,0.04047929748371947,0
+Neil Armstrong's first to do moonwalk for space creature (5),space creature,ALIEN,0.0,0
+Remix Elvis covers (5),covers,VEILS,0.09232139829308136,0
+"Batter, after warming up, put in mediocre performance (5)","Batter, after warming up",CREPE,0.0,0
+Cancel culture's even found here! (4),found here,CLUE,0.03930104697682116,0
+Pair falling apart over kiss? They made Up! (5),They made Up,PIXAR,0.0,0
+Farmer legally amputated both limbs like a wild animal (7),like a wild animal,FERALLY,0.022306426837697485,0
+Tips on Thursday's racing events edited for tomorrow's paper? (4),tomorrow's paper?,TREE,0.02998665843138879,0
+"Tea stirrer squeezing teabag on the left and right (4, 2)",right,SPOT ON,0.04249803280195218,1
+Doctor asked about nurse's head wound (6),wound,SNAKED,0.04416443453527434,0
+Hybrid gene's hidden connection (6),connection,BRIDGE,0.0,0
+"Swift, Jay-Z or Eminem? (5)",Swift,RAPID,0.0,0
+"Move behind pulpit, finally getting speaking job (5)",Move behind,TWERK,0.0,0
+Buyout arranged by Google ultimately!? (7),Buyout arranged by Google ultimately,YOUTUBE,0.10461125462816531,0
+Strap on the arm from stealing tea leaves (5),Strap on the arm,SLING,0.028752734759226416,0
+Regulars in bars keep spinning alt-country album (5),country album,ATLAS,0.030925224983152415,0
+"It's not important to wash nuts (2, 4)",It's not important,SO WHAT,0.04527674232420867,0
+"Make-up may scare, as not quite finished (7)",Make-up,MASCARA,0.11234277891542771,0
+Two women briefly take wedding vow when one's husband is late (5),when one's husband is late,WIDOW,0.021976756001849427,1
+"Rallies to move around a court? Imperative! (3, 4)",a court? Imperative,ALL RISE,0.04354486618561497,0
+"Walked over the rainbow initially, Dorothy's heading beyond Oz. (8)",Walked over,TROUNCED,0.0851094421849754,1
+Glorify a way-out recital? (5),Glorify,ADORE,0.041007060023442815,1
+Critical aid for heart of calico cat (8),Critical aid,LIFELINE,0.0,1
+Some shared rumours about heinous crime (6),heinous crime,MURDER,0.0,0
+Old family member forgetting one year from a nice story (8),Old family member,ANCESTOR,0.02185507685681808,1
+Small time unit. Quick. It's mere seconds!? (6),Small time unit. Quick. It's mere seconds!?,MINUTE,0.046571090944488185,0
+"Monkey with no cigar, as nature intended (7)",as nature intended,ORGANIC,0.0,0
+Wooden box packed with the heartiest of fresh produce (6),produce,CREATE,0.03758537834999069,1
+A selection of decidedly retro GameCubes (4),GameCubes,DICE,0.0,0
+Select sound bites (6),Select,CHOOSE,0.04047929748371947,1
+"Smeagol lost Sam & ring, ruined part of journey (3)",part of journey,LEG,0.0,1
+How to make cat cater for snake? (5),snake,ADDER,0.0,0
+Plan he abandoned in the end (6),Plan,INTEND,0.0,0
+Country lanes twisting around oddly cut hedge (7),Country,SENEGAL,0.0,0
+Hounds in races. As in labs? (7),As in labs,ARSENIC,0.029352109213202998,0
+"Essentially reposed, at ease!? (6)","Essentially reposed, at ease",SEDATE,0.14647203490072522,0
+Women ghosted by me? The other way around this time! (3),this time,NOW,0.0,0
+More cops moving someone behind bars? (8),someone behind bars,COMPOSER,0.020080298031225168,0
+City auditing 80 egg producers (6),City,ATHENS,0.0,1
+Develop fun resort over the hill (6),Develop,UNFOLD,0.0,1
+DNA brought back to catch a criminal - a contract killer? (8),contract killer,ANACONDA,0.09868254450863254,1
+"Make tea, dear (5)",Make tea | dear,STEEP,0.02875273475922641,0
+Perhaps backpacking close by Amsterdam? (5),Perhaps,MAYBE,0.0,0
+"Bob Dylan sorely missed 50’s pop group (3, 4)",pop group,BOY BAND,0.0,1
+Feel mature after clearing elm property (7),property,FEATURE,0.0,0
+drUg-deaLing casE!? (7),drUg-deaLing casE!?,CAPSULE,0.06835264045208839,0
+Love us madly? Grab 1000 books! (7),books,VOLUMES,0.041007060023442815,1
+Last five cappuccinos sent back in waves? (5),in waves,SONIC,0.0,0
+"Cockney's house with ""Final Inspection"" sign (4)",sign,OMEN,0.05951439576030657,1
+Puzzle book's debut released by beaming eccentric (6),Puzzle,ENIGMA,0.0,0
+Owen's stomach turned after dough-nut (6),nut,CASHEW,0.0,1
+"Maybe love to hate ally of Caesar, J. (7)",Maybe love to hate,ANTONYM,0.021147035969590496,1
+Stab piercing rogue's shield (5),Stab,GUESS,0.0,0
+"Corrupted Macs with fake antivirus protection (4, 4)",antivirus protection,FACE MASK,0.0,0
+Eye doctor orders bifocals and heads back home (5),home,ABODE,0.05355095314996731,0
+Can't stand around bomb site and be indecisive (8),be indecisive,HESITATE,0.07511314174617373,1
+Chances of winning big in bridge? (4),Chances of winning,ODDS,0.059604575819018714,0
+"500th out-take from funny Brad Pitt cameo (3, 4)",cameo,BIT PART,0.0,1
+Inside Stephanie's revealing skirt (8),skirt,SIDESTEP,0.038442532713501655,0
+Master of ceremonies holds one!? (3),Master of ceremonies holds one!?,MIC,0.02397891966534986,1
+One silver piercing belonging to me. Fancy! (7),Fancy,IMAGINE,0.0,1
+Remains hopeful heading into rough seas (5),Remains,ASHES,0.0410070600234428,0
+Harvest turnip beside banks of creek? (4),Harvest,PICK,0.0,0
+Epsilon after O...mega? (4),mega?,HUGE,0.0,1
+Original amigos each only halfway through paperwork (7),paperwork,ORIGAMI,0.03089749232793729,0
+Minute Cryptic finally solved (not against the clock) (7),(not against the clock),UNTIMED,0.0,0
+Does weed. Lacks leadership. Turns 18+ (4),Does,DEER,0.05951439576030657,1
+"Devours wool & furs, spits out our feathers (5, 4)",Devours,WOLFS DOWN,0.06203156773119886,1
+De Niro's acting decreased with Heat (6),decreased with Heat,IRONED,0.07305580105252246,0
+"_isappea_ fr_m cam_us!? (4, 3)",_isappea_ fr_m cam_us!?,DROP OUT,0.0,0
+Did butterfly finally flutter away from insect group? (4),Did butterfly,SWAM,0.0,1
+"Changes t-shirts, pants (7)",pants,THIRSTS,0.13388243192443922,0
+Rang and informed by phone (6),Rang,TOLLED,0.0,1
+"Call coverage on WhatsApp is, without question, bad (6)",bad,CRAPPY,0.0,1
+A major possibly participating in march or drill (5),A major possibly,CHORD,0.028277548307520002,0
+"Well done! *pops wine cork* (4, 4)",Well done!,NICE WORK,0.0273953308141047,0
+Chief scared witless without loud cry (5),loud cry,SHOUT,0.0396627494204973,0
+Harp on about unfortunate issue (6),unfortunate issue,ORPHAN,0.0233746236914447,0
+"Centuries ago, you curtailed tour around hotel (4)","Centuries ago, you",THOU,0.0956676328600766,1
+What you put on scrambled tofu with no sides (6),What you put on,OUTFIT,0.14796542632503307,0
+"Exhausted, Tim and Fred both give up sex (5)","Exhausted,",TIRED,0.03448998953123609,1
+Heart to heart hurts legendary king (6),legendary king,ARTHUR,0.02729485362722794,0
+Cool block house of Lego is now reassembled without directions (5),Cool block house,IGLOO,0.05840739766264853,1
+One gram chess piece sounded light (6),light,IGNITE,0.04416443453527434,1
+Mixed tennis sides lost 6-3 + 6-0 (4),6-3 + 6-0,NINE,0.0,0
+Mexican snack filled with beans occasionally and this sauce? (7),this sauce?,TABASCO,0.02866157755289528,1
+Crop is blasted with circle - a sign from above (7),a sign from above,SCORPIO,0.022962517562569073,1
+Some nudist ran down beach (6),beach,STRAND,0.0,0
+Wine finally dumped in backstreet for same day delivery? (5),same day delivery?,TWINS,0.0,1
+One sporting terrible horn!? (5),One sporting terrible horn!?,RHINO,0.02059579788679131,1
+Some feel big election setback is understandable (7),understandable,LEGIBLE,0.15741513654112163,0
+Throw off anorak and go for jumper with pouch (8),jumper with pouch,KANGAROO,0.0,0
+Zip on handbag regularly splits (4),Zip,NADA,0.0,0
+Close to arrest after lovers undressed in public (5),in public,OVERT,0.0,0
+Take offence at peculiar entrées left by character with an accent (6),Take offence at,RESENT,0.05332395796183283,1
+"Theatre performer longing to burst into song, mostly (7)",Theatre performer,SURGEON,0.0,1
+Free lunch ain't free (7),free,UNCHAIN,0.0,0
+One covered in scales swimming at cove (6),One covered in scales,OCTAVE,0.07210124969994364,0
+Siesta: mid-morning to twelve (5),twelve,DOZEN,0.0,1
+"Determined age of deceased, back around end of August (5)",Determined age of,DATED,0.1568383347345249,1
+My pole dancing is put to use (6),put to use,EMPLOY,0.0,0
+Hacker is transparent about wiping contents of videotape (7),Hacker,CLEAVER,0.12170566815950139,1
+Lady from Lima flew out of New Orleans (6),Lady,SENORA,0.0,1
+"""Australian Animals"" exhibit in science museum (4)","""Australian Animals""",EMUS,0.026315713557549983,0
+Empty gesture after judo finalist ignored referee (5),referee,JUDGE,0.03844253271350164,0
+Provisional Foreign Minister snubbed Chief of Staff (7),Provisional,INTERIM,0.0,0
+Hide second family (4),Hide,SKIN,0.0,1
+Hot ex cropped out of sexy cuddling photo (5),Hot,SPICY,0.0,1
+"Angas upset about rambling, lacklustre kind of wordplay (8)",kind of wordplay,ANAGRAMS,0.0,0
+Eye rolling feels good occasionally (4),Eye,OGLE,0.06804963087832473,0
+Dimension warping space-time (6),Dimension,ASPECT,0.0,1
+Spiny-flinging Lakitu still defeats Mario & Luigi at the second level (7),level,PLATEAU,0.0,0
+"Rabbit bounds behind pine, hiding face, motionless (5)",motionless,INERT,0.0,0
+Cat stole cod pieces on the counter (6),Cat,OCELOT,0.05612175491366004,0
+Venn's first borderless diagram used to solve hard problems? (6),used to solve hard problems?,VIAGRA,0.0,0
+"Zip, zilch, zero speed (5)","Zip,",OOMPH,0.0,1
+Hurry after romantic's latest squeeze (5),squeeze,CRUSH,0.0,1
+They say extra small can be too much ! (6),too much,EXCESS,0.0,0
+Butcher to carve ham (7),ham,OVERACT,0.0,0
+Chap in a tavern secretly gets smashed while celebrating? (6),gets smashed while celebrating?,PINATA,0.037399346125102595,0
+Fancy female leaves feedback about knight (6),Fancy,DESIRE,0.0,1
+British Bake Off food held together by spit? (5),food held together by spit?,KEBAB,0.0,1
+Vlad's flex on other vampires? (7),Vlad's,IMPALER,0.0,0
+Stray feline takes possession of vacant home (5),Stray,CHEAT,0.0,1
+Utter knucklehead follows parking sign into ocean (5),Utter,SPEAK,0.0,1
+Spot for a massage ... a little lower? (4),Spot for a massage | a little lower?,CALF,0.0,0
+Warn very fit onlookers to go back inside (6),Warn,NOTIFY,0.0,0
+"No need to explain Mike's unwrapped present (1, 4)",No need to explain,I KNOW,0.024369200829988433,1
+Film Oscar pocketed by shifty host (5),Film,SHOOT,0.0,1
+Twist elbow dropping whisky into gin and tonic cup (6),cup,GOBLET,0.0,1
+"And so, on the fifth of March, make a lasting impression! (4)",make a lasting impression!,ETCH,0.0,1
+Go thirds in pet turkey (3),Go,TRY,0.0,0
+Untidy house guests evacuated in shame (6),Untidy house,PIGSTY,0.02952601223285336,1
+Cinema illegally hides message on a screen? (5),message on a screen?,EMAIL,0.0,0
+Seabird havin' a smoke (6),Seabird,PUFFIN,0.0,1
+Crack second pitted olive (5),Crack,SOLVE,0.0,1
+Fail promise to groom dog (4),dog,FIDO,0.06804963087832473,1
+A group of sailors noisily gather (6),gather,ACCRUE,0.0,1
+Head of security speaking following crime? (8),following crime?,STALKING,0.1221906957051557,1
+"Apologies for circulating piece of propaganda by mail (2, 3)",Apologies,MY BAD,0.0,0
+Colour replay of serve after six-love (6),Colour,VIOLET,0.04047929748371947,1
+Dank memes on Instagram sent to principals (5),Dank,MOIST,0.0,0
+Worry that girl follows fake account (6),Worry,BOTHER,0.0,1
+Visitor centre rents renovated places underground (6),places underground,INTERS,0.04561580241335248,0
+Temporary contract in government sector (6),Temporary,ACTING,0.0,0
+"Spontaneous landing place for swat? (2, 3, 3)",Spontaneous | landing place for swat?,ON THE FLY,0.04203364545987397,0
+Demonstrate lying in empty double bed (6),Demonstrate lying,DEBUNK,0.07847150499319552,1
+Alien rested heart and phoned emergency room (8),Alien,STRANGER,0.0,1
+Ponderin' about length of cotton cloth (6),cotton cloth,MUSLIN,0.027294853627227944,1
+"Caddies periodically follow golf score , walking as a group? (6)",walking as a group?,PARADE,0.0,1
+Coat of paint removed after Boeing's final acquisition (4),acquisition,GAIN,0.03658806439734955,0
+_estow _enevolence!? (5),_estow _enevolence!?,BLESS,0.046667253102355345,0
+Intermittent pain in body to irritate (5),irritate,ANNOY,0.0,0
+Sister's half-brothers? (4),Sister's,HERS,0.08938749293545313,0
+"In farm buildings, auctioneer's close to tears (6)",tears,SHREDS,0.04416443453527434,1
+"Certain breathing troubles without the latest inhaler (2, 3, 3)",Certain,IN THE BAG,0.09868742263523536,0
+Provide a lipstick sample for model (5),model,IDEAL,0.10112251282501054,0
+Senior female golfer gutted by a damn mistake (7),Senior female,GRANDMA,0.026318377984031586,0
+Changes actress!? (7),Changes actress!?,RECASTS,0.04571100259792856,0
+Even nerdy guys can be badass (4),badass,EDGY,0.0,0
+Deliver extremely popular puzzling video (7),Deliver,PROVIDE,0.034898349366861266,0
+Broadcasters last for so long in Spain (6),Broadcasters,RADIOS,0.05961489684039474,1
+Load empty folder with 1000 in binary (7),Load,FREIGHT,0.0,1
+30 days for corrupt liar to seize power! (5),30 days,APRIL,0.0,0
+Throw some symbolic boomerangs (3),Throw,LOB,0.0,0
+Occasionally skinned by fifth grader!? (4),Occasionally skinned by fifth grader!?,KNEE,0.02010919154489307,0
+Helpers accidentally misplaced league ball (6),ball,SPHERE,0.0,1
+Sharing these unique clues keeps beginners baffled (5),baffled,STUCK,0.0,0
+Listening to heavy rock is more adventurous (6),more adventurous,BOLDER,0.0,1
+Video's intro and outro cut by friend perfectly (7),perfectly,IDEALLY,0.09868742263523536,1
+Looks at spouse's rear? Of course! (4),Looks at,EYES,0.0440795994674987,1
+Vocalist raps on remixed disc (7),Vocalist,SOPRANO,0.0,1
+"Cool, cooler & ultimately coolest babe (6)",babe,INFANT,0.0,1
+Object to HR interviewing notorious gang leaders (5),Object,THING,0.0,0
+Drunk actor Johnny sent back following agreement in Mexico (6),Drunk,SIPPED,0.0,1
+Doctor screen-capturing information from the heart (7),from the heart,SINCERE,0.024895014056333195,1
+Pirate chooses caged parrot (4),parrot,ECHO,0.0,0
+City drum beat is on-and-off (5),City,DUBAI,0.0,0
+"Iron crumpled shirt, removing its fourth kink (6)",kink,FETISH,0.0,1
+"""6 minus 10"" sounds like any mathematical function (4)",mathematical function,SINE,0.0,1
+Fearless clue writer goes after silverback (4),Fearless,GAME,0.0,1
+Meal Uncle John cooked containing zero joules (8),Meal,LUNCHEON,0.0,1
+Enchanting woman follows opening of stock exchange (6),exchange,SWITCH,0.0352348384873934,1
+Ruler presiding over northern region (8),Ruler,GOVERNOR,0.07996306790897924,0
+Fire starts in kitchen cabinets and spreads around (4),Fire,SACK,0.0,0
+Earliest booty call for escort (5),escort,BRING,0.0,1
+Final recourse by captain in plane!? (5),Final recourse by captain in plane!?,EJECT,0.017740578477816852,1
+Purchase trapped soul of Dennis Hopper (5),Hopper,BUNNY,0.0,1
+Followed members of staff at Home Depot (8),Followed,FATHOMED,0.13477398542330465,0
+Dies incorrectly handling power saw (5),saw,SPIED,0.06123094334544521,1
+Notice slice of cheese on the counter (3),Notice,SEE,0.05612175491366004,0
+Listening to see why enclosed stack of paper is whitish (6),whitish,CREAMY,0.0,1
+"Star in G-rated drama (3, 5)",Star,RED GIANT,0.0,0
+Yrala's revenge ? (7),revenge,PAYBACK,0.0,0
+Passed out from nitrogen leaking out of dental surgery (5),Passed out,DEALT,0.03536301593108156,1
+Take firearm west to acquire some gold (6),some gold,NUGGET,0.0,1
+Audio snippet of piano is ethereal (5),Audio,NOISE,0.0,0
+US agency holds faceless author to certain standards (8),certain standards,CRITERIA,0.04031730752839757,1
+Unfairly assume rude JPEG is photoshopped (8),Unfairly assume,PREJUDGE,0.022939226460672535,0
+Bore physician with unlimited bills (5),Bore,DRILL,0.0,1
+Sewer rat reflecting about oil pollution (6),Sewer,TAILOR,0.04416443453527434,0
+"Take increasing positions in Cisco, BHP, Amazon, Disney, Costco, Procter & Gamble (6)",Take,CHANCE,0.04908259294847067,0
+Newsroom is happy to feature accident (6),accident,MISHAP,0.0,0
+Group of singers releases disc with production's first tweet (5),tweet,CHIRP,0.0,1
+"Acne is erupting soon (2, 1, 3)",soon,IN A SEC,0.09555392669038872,0
+Not easy to hide donut stash (5),stash,HOARD,0.0,0
+Giant tortoise is tracked around narrow openings (5),Giant,TITAN,0.048185057524899266,0
+Husky hears another cart-puller? (6),Husky,HOARSE,0.04416443453527434,1
+Get to share a chocolate block (5),Get to,REACH,0.0,0
+NYT's disrupted by a strike order for writers (6),order for writers,SYNTAX,0.0,1
+Mock bloody revolution and hide guillotine? (6),Mock,DERIDE,0.0,1
+"Beef in my stew sounds good (4, 2, 2)",sounds good,FINE BY ME,0.0,0
+Single lady disheartened after Tony undressed (4),Single,ONLY,0.0,0
+Dictator's oil nation (6),nation,GREECE,0.0,1
+Rock star embraces metalcore (4),Rock,STUN,0.0,1
+Unsettling job for a jam maker? (7),Unsettling | job for a jam maker?,JARRING,0.18064628391060764,0
+"Scoff at Hera, smuggling Zeus to Hercules (6)",Zeus to Hercules,FATHER,0.07970662396756811,0
+Universal negativity when elderly dad debuts single (5),single,UNWED,0.0,0
+Less pay?! Principals quit schoolwork (5),schoolwork,ESSAY,0.0,0
+Agriculture boss carried back on the wagon? (5),on the wagon?,SOBER,0.0,0
+Teams bewildered by rugby sides' skill (7),skill,MASTERY,0.0,0
+Sluggish grocery shopping from memory ? (8),Sluggish | grocery shopping from memory ?,LISTLESS,0.013244902879334055,0
+Satellite amplifies countless notifications in seconds (4),Satellite,MOON,0.0,0
+Shocked when handbag has taser inside (6),Shocked,AGHAST,0.0,0
+"Two notes by Bieber, not in tune (6)",tune,ADJUST,0.0,1
+Like baking without crusts (4),Like,AKIN,0.0,0
+Bullet point deleted from memo after third draft (4),Bullet,AMMO,0.0,1
+Tripping up? (4),Tripping | up,HIGH,0.0,0
+Misses trolls occasionally after Instagram rejection (5),Misses,GIRLS,0.04416443453527434,1
+Influencer's content goes viral? (3),goes viral?,FLU,0.0,0
+Ghastly horse rides lacked any direction (6),Ghastly,HORRID,0.0,1
+Turn down seminar audio (6),Turn down,LESSEN,0.06743557494279506,1
+Timber pruned with force for bark (4),bark,WOOF,0.0,1
+Carry top ten finalists off (4),Carry,TOTE,0.0,0
+Post office withholds sexy picture (5),picture,PHOTO,0.041007060023442815,1
+Third play by Shakespeare about love on a ship (6),on a ship,ABOARD,0.0352348384873934,1
+Messy lion halves mane where internet audience gathers (6),where internet audience gathers,ONLINE,0.0718083760209618,0
+Cat joins in conversation (4),Cat,LYNX,0.0,1
+Seize control of greeting card? (6),Seize control of,HIJACK,0.0,1
+Nation oddly cancelled signed visa (5),Nation,INDIA,0.0,0
+Fun sort of robbery involving mafia boss (8),Fun sort,HEDONIST,0.0316433479677178,1
+Cremation vessel in Rome distressed funeral-goer (7),funeral-goer,MOURNER,0.1787225813960896,1
+Identical essay read aloud by yours truly (4),Identical,SAME,0.0,1
+Stick cooling eggs in the trash (5),Stick,CLING,0.0,1
+Southern couple embraced very French accent (6),accent,STRESS,0.0,1
+Cost to keep original roof on the house (4),on the house,FREE,0.07234713704349352,1
+Formerly ripe bananas perish (6),perish,EXPIRE,0.0,1
+Dispute average grade on exam (7),Dispute,CONTEST,0.034898349366861266,1
+Money from dad's nephew to Miss America (4),Money,COIN,0.0,1
+Hearing organs after a piano duet emerges (7),emerges,APPEARS,0.03489834936686125,1
+Vegan's belly ready to eat beef (5),beef,GRIPE,0.0,1
+Prince's home extremely late after play group? (6),Prince's home,CASTLE,0.02834478455382773,1
+Sudden urge for simple puzzle grips half of us (7),Sudden urge,IMPULSE,0.02866157755289528,0

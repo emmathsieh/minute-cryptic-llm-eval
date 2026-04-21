@@ -1,0 +1,7 @@
+model,Has_Question_Mark,Accuracy,Count
+claude-sonnet-4-6,False,0.7095238095238096,420
+claude-sonnet-4-6,True,0.8350515463917526,194
+deepseek-chat,False,0.6904761904761905,420
+deepseek-chat,True,0.654639175257732,194
+gpt-4o,False,0.5452380952380952,420
+gpt-4o,True,0.4690721649484536,194

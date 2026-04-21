@@ -1,0 +1,22 @@
+model,Community Par,Average_LLM_Par,Count
+claude-sonnet-4-6,1,0.4166666666666667,12
+claude-sonnet-4-6,2,0.5,42
+claude-sonnet-4-6,3,0.6818181818181818,22
+claude-sonnet-4-6,4,1.0,1
+claude-sonnet-4-6,5,3.0,1
+claude-sonnet-4-6,6,0.0,1
+claude-sonnet-4-6,7,4.0,1
+deepseek-chat,1,0.3333333333333333,12
+deepseek-chat,2,0.6190476190476191,42
+deepseek-chat,3,1.0454545454545454,22
+deepseek-chat,4,4.0,1
+deepseek-chat,5,4.0,1
+deepseek-chat,6,4.0,1
+deepseek-chat,7,4.0,1
+gpt-4o,1,0.6666666666666666,12
+gpt-4o,2,0.9523809523809523,42
+gpt-4o,3,1.4545454545454546,22
+gpt-4o,4,4.0,1
+gpt-4o,5,4.0,1
+gpt-4o,6,4.0,1
+gpt-4o,7,4.0,1
